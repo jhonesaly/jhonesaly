@@ -1,52 +1,38 @@
-# 👨‍💻 About 
+# Hi, I'm Alyson Jhones 👋
 
-Greetings! 👋
+**Senior Full-Stack Software Engineer** specializing in high-concurrency systems, back-end architecture with **Java (Spring Boot)**, and modern front-ends with **TypeScript / Angular**. 
 
-My work is maintened in gitlab, so this page doesn't reflect my activity, unfortunately.
+Currently architecting and scaling mission-critical GovTech applications serving **10M+ monthly requests** at Serpro.
 
-My diverse background, including a period of significant leadership development and distinguished performance at the Brazilian Army's military academy, along with a rigorous Mechanical Engineering education from UnB (where I graduated with a high academic standing), has equipped me with an exceptional ability to learn rapidly, manage complex projects, and operate under pressure.
+---
 
-This unique foundation underpins my current proficiency as a Full-Stack Developer. I develop robust software solutions, from designing and implementing high-performance backends with Spring Boot to crafting engaging and efficient user experiences using Angular. Furthermore, I ensure the reliability and stability of these applications through meticulous Playwright end-to-end testing, guaranteeing an excellent user experience from development to deployment.
+### ⚡ Key Impact Highlights
 
-## **✉️ Contact Me!**
+* **Performance Optimization:** Slashed legacy API latency from **53s down to 33ms** (98% reduction) in high-throughput environments via distributed caching and query optimization.
+* **Test Automation & QA:** Architected Playwright E2E suites and automated CI/CD checks, cutting QA release cycles from 4 hours to 8 minutes.
+* **Backend Architecture:** Expertise in Java (Spring Boot), PostgreSQL optimization, microservices, and reliable cloud deployments.
 
-<code><a href="https://www.linkedin.com/in/alyson-jhones-539767121/" target="_blank"><img height="30" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></code>
+---
 
--------
+### 🛠️ Core Tech Stack
 
-## **📚 STACK**
+**Languages & Backend:**  
+`Java` `Spring Boot` `TypeScript` `Python` `Django` `REST APIs` `PostgreSQL` `MySQL`
 
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador iuriCode">
+**Frontend & Testing:**  
+`Angular` `React` `Playwright (E2E)` `JUnit` `Mockito`
 
+**DevOps, Cloud & Tooling:**  
+`Docker` `AWS` `GitLab CI/CD` `GitHub Actions` `Linux`
 
-### **💻 OS**
+---
 
-<code><img height="30" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"></code>
-<code><img height="30" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></code>
+### 📌 Note on Code Activity
+> Most of my daily enterprise architecture and production commits live in private corporate **GitLab** repositories (handling federal-level operations). I use GitHub primarily for open-source contributions, technical research, and personal projects.
 
-### **🚀 Skills**  
+---
 
-<code><img height="30" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"></code>
-### **⚡ Database**
+### 📫 Connect with Me
 
-<code><img height="30" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white"></code>
-
-------
-
-## **📊 GitHub Stats:**
-
-![Jhones's GitHub stats](https://github-readme-stats.vercel.app/api?username=jhonesaly&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jhonesaly&layout=compact&theme=tokyonight)
-
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=jhonesaly" alt="jhonesaly" /></p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jhonesaly)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jhonesaly@gmail.com)
