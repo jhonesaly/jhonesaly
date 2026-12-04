@@ -1,6 +1,6 @@
 # Hi, I'm Alyson Jhones 👋
 
-**Senior Full-Stack Software Engineer** specializing in high-concurrency systems, back-end architecture with **Java (Spring Boot)**, and modern front-ends with **TypeScript / Angular**. 
+**Full-Stack & AI Software Engineer** building high-concurrency systems with **Java (Spring Boot)**, **TypeScript (Angular/React)**, **Python**, and **AI/LLM workflows**.
 
 Currently architecting and scaling mission-critical GovTech applications serving **10M+ monthly requests** at Serpro.
 
@@ -8,22 +8,35 @@ Currently architecting and scaling mission-critical GovTech applications serving
 
 ### ⚡ Key Impact Highlights
 
-* **Performance Optimization:** Slashed legacy API latency from **53s down to 33ms** (98% reduction) in high-throughput environments via distributed caching and query optimization.
-* **Test Automation & QA:** Architected Playwright E2E suites and automated CI/CD checks, cutting QA release cycles from 4 hours to 8 minutes.
-* **Backend Architecture:** Expertise in Java (Spring Boot), PostgreSQL optimization, microservices, and reliable cloud deployments.
+* **Performance Optimization:** Slashed legacy API latency from **53s down to 33ms** (99.9% reduction) in high-throughput environments via distributed caching and query optimization.
+* **Test Automation & CI/CD:** Architected Playwright E2E suites and automated CI/CD checks, cutting QA release cycles from **4 hours to 8 minutes**.
+* **Test Coverage & Reliability:** Raised automated test coverage from **4% to 91%** in a production full-stack application (**Python/Django**, **React**, **PostgreSQL**).
+* **AI Engineering & Automation:** Building LLM-powered agents and automated workflows using **LangChain**, **Generative AI APIs**, and **n8n**.
 
 ---
 
 ### 🛠️ Core Tech Stack
 
 **Languages & Backend:**  
-`Java` `Spring Boot` `TypeScript` `Python` `Django` `REST APIs` `PostgreSQL` `MySQL`
+`Java` `Spring Boot` `TypeScript` `Python` `Django` `Node.js` `REST APIs` `PostgreSQL`
+
+**AI & Machine Learning:**  
+`Python` `LangChain` `LLM APIs` `RAG` `Prompt Engineering` `n8n`
 
 **Frontend & Testing:**  
 `Angular` `React` `Playwright (E2E)` `JUnit` `Mockito`
 
 **DevOps, Cloud & Tooling:**  
 `Docker` `AWS` `GitLab CI/CD` `GitHub Actions` `Linux`
+
+---
+
+### 🎓 Credentials & Continuous Learning
+
+* **MITx 6.86x:** Machine Learning with Python (Linear Models to Deep Learning)
+* **HarvardX CS50:** Introduction to Artificial Intelligence with Python
+* **Huawei Cloud Developer Associate in AI** (HCCDA-AI)
+* **Postgraduate Degrees:** Information Security *(completed)* & Artificial Intelligence *(in progress)*
 
 ---
 
